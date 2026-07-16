@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-ROSP870419HTLJNS03
+ROSP870419HTLJNS03
